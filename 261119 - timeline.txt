@@ -1,4 +1,4 @@
-04:00 wake up
+hh04:00 wake up
 04:15 morning blessings
 04:30 Halacha
 04:45 ride work
@@ -26,7 +26,3 @@
 22:00 retrospect
 23:00 washing and cleaning
 23:36 Hebrew
-00:34 sleep
-00:45 Torah videos
-01:00 Setup soft for report diary
-01:40
